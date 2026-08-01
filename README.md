@@ -399,4 +399,3 @@ Cybersecurity Student | SOC Analyst Aspirant
 - Defensive Security
 - Security Monitoring
 
-⭐ If you found this project useful, consider giving the repository a star.
