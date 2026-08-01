@@ -143,32 +143,83 @@ OSINT-Investigation-and-Intelligence-Gathering/
 
 ## 🌐 Target Website
 
-![Homepage](Screenshots/01_Website_Homepage.png)
+<img src="Screenshots/01_Website_Homepage.png" width="900">
 
 ---
 
 ## 📄 WHOIS Information
 
-![WHOIS](Screenshots/02_WHOIS.png)
+<img src="Screenshots/02_WHOIS.png" width="900">
 
 ---
 
 ## 🌍 DNS Records
 
-![DNS Records](Screenshots/03_DNS_Records.png)
+<img src="Screenshots/03_DNS_Records.png" width="900">
+
+<img src="Screenshots/04_DNS_Records.png" width="900">
+
+<img src="Screenshots/05_DNS_Records.png" width="900">
+
+<img src="Screenshots/06_DNS_Records.png" width="900">
+
+<img src="Screenshots/07_DNS_Records.png" width="900">
+
+<img src="Screenshots/08_DNS_Records.png" width="900">
+
+---
+
+## 🌎 IP Information
+
+### Primary IP
+
+<img src="Screenshots/09_IPInfo_104.21.38.193.png" width="900">
+
+### Secondary IP
+
+<img src="Screenshots/10_IPInfo_172.67.137.239.png" width="900">
 
 ---
 
 ## 🔒 SSL Certificate Analysis
 
-![SSL Labs](Screenshots/05_SSL_Labs.png)
+### SSL Overview
+
+<img src="Screenshots/11_SSL_Overview.png" width="900">
+
+### Certificate Details
+
+<img src="Screenshots/12_SSL_Certificate.png" width="900">
+
+### Supported TLS Protocols
+
+<img src="Screenshots/13_TLS_Protocols.png" width="900">
+
+### Cipher Suites
+
+<img src="Screenshots/14_Cipher_Suites.png" width="900">
+
+### SSL Handshake
+
+<img src="Screenshots/15_Handshake.png" width="900">
 
 ---
 
 ## 🛡️ Security Headers
 
-![Security Headers](Screenshots/06_Security_Headers.png)
+<img src="Screenshots/16_Security_Headers.png" width="900">
 
+---
+
+## ⚙️ Technology Stack
+
+<img src="Screenshots/17_Technologies.png" width="900">
+
+---
+
+## 🗺️ Sitemap
+
+<img src="Screenshots/18_sitemap.xml.png" width="900">
 ---
 
 ## ⚙️ Technology Stack
