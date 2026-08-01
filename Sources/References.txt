@@ -1,0 +1,17 @@
+References
+
+https://lookup.icann.org/
+
+https://www.whois.com/
+
+https://dnschecker.org/
+
+https://ipinfo.io/
+
+https://www.ssllabs.com/
+
+https://securityheaders.com/
+
+https://builtwith.com/
+
+https://crt.sh/
