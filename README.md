@@ -225,24 +225,24 @@ OSINT-Investigation-and-Intelligence-Gathering
 
 ---
 
-## 🛡 Security Headers
+## 🛡️ Security Headers
 
 <img src="Screenshots/16_Security_Headers.png" width="900">
 
 ---
 
-## ⚙ Technology Stack
+## ⚙️ Technology Stack
 
 <img src="Screenshots/17_Technologies.png" width="900">
 
 ---
 
-## 🗺 Sitemap
+## 🗺️ Sitemap.xml
 
 <img src="Screenshots/18_sitemap.xml.png" width="900">
 
 ---
----
+
 
 # 🤖 robots.txt
 
